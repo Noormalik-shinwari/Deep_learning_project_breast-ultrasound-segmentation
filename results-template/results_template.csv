@@ -1,0 +1,4 @@
+experiment,split,Dice,IoU,BoundaryF1,HD95,Dice_small,Dice_medium,Dice_large,params,inference_ms
+E1,test,0.74,0.644,0.601,21.1,0.726,0.822,0.68,1942289,68
+E2,test,0.743,0.654,0.629,18.4,0.795,0.766,0.673,1964657,68
+E3,test,0.734,0.636,0.591,20.9,0.711,0.784,0.71,1964657,58

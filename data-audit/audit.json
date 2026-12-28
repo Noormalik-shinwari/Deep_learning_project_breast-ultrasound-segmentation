@@ -1,0 +1,48 @@
+{
+  "total_rows": 780,
+  "class_counts": {
+    "benign": 437,
+    "malignant": 210,
+    "normal": 133
+  },
+  "mask_present_by_class": {
+    "benign": 437,
+    "malignant": 210,
+    "normal": 133
+  },
+  "blank_masks_by_class": {
+    "normal": 133
+  },
+  "size_mismatch_count": 0,
+  "image_sizes_top": {
+    "557x465": 6,
+    "562x470": 5,
+    "775x587": 4,
+    "772x574": 4,
+    "557x471": 4,
+    "564x469": 4,
+    "560x468": 4,
+    "556x467": 4,
+    "558x467": 4,
+    "562x471": 3
+  },
+  "lesion_frac_describe": {
+    "count": 647.0,
+    "mean": 0.09435428270719869,
+    "std": 0.09877604343439421,
+    "min": 0.002812360053739364,
+    "25%": 0.022400601968078283,
+    "50%": 0.057643094002306806,
+    "75%": 0.13089808296550495,
+    "max": 0.5629242238789363
+  },
+  "tertile_cut_points": {
+    "0.3333333333333333": 0.03169418377324222,
+    "0.6666666666666666": 0.10385013612420053
+  },
+  "exact_dup_rows": 2,
+  "near_dup_pairs_phash_le6": 200,
+  "dup_clusters": 137,
+  "dup_images_involved": 304,
+  "lesion_images_n": 647
+}

@@ -1,0 +1,231 @@
+% references.bib — Breast Ultrasound Segmentation (Attention U-Net + Boundary Loss on BUSI)
+% 22 entries: 19 core papers + DCSAU-Net, V-Net and Generalised Dice.
+% Forenames verified 2026-11-26 against Crossref (publisher metadata) and the
+% arXiv API — NOT guessed. See FORENAME_CORRECTIONS.md for the six entries
+% whose initials in the earlier version were wrong.
+% DOIs and arXiv identifiers are copied verbatim from the literature report.
+% No PDFs are included; use the DOI / URL fields to reach each paper.
+
+@article{aldhabyani2020dataset,
+  author  = {Al-Dhabyani, Walid and Gomaa, Mohammed and Khaled, Hussien and Fahmy, Aly},
+  title   = {Dataset of breast ultrasound images},
+  journal = {Data in Brief},
+  volume  = {28},
+  pages   = {104863},
+  year    = {2020},
+  doi     = {10.1016/j.dib.2019.104863},
+  url     = {https://pmc.ncbi.nlm.nih.gov/articles/PMC6906728/}
+}
+
+@inproceedings{ronneberger2015unet,
+  author    = {Ronneberger, Olaf and Fischer, Philipp and Brox, Thomas},
+  title     = {U-Net: Convolutional Networks for Biomedical Image Segmentation},
+  booktitle = {Medical Image Computing and Computer-Assisted Intervention (MICCAI 2015)},
+  series    = {Lecture Notes in Computer Science},
+  volume    = {9351},
+  pages     = {234--241},
+  year      = {2015},
+  doi       = {10.1007/978-3-319-24574-4_28},
+  url       = {https://link.springer.com/chapter/10.1007/978-3-319-24574-4_28}
+}
+
+@article{oktay2018attention,
+  author  = {Oktay, Ozan and Schlemper, Jo and Le Folgoc, Loic and Lee, Matthew and Heinrich, Mattias and Misawa, Kazunari and Mori, Kensaku and McDonagh, Steven and Hammerla, Nils Y. and Kainz, Bernhard and Glocker, Ben and Rueckert, Daniel},
+  title   = {Attention U-Net: Learning Where to Look for the Pancreas},
+  journal = {arXiv preprint arXiv:1804.03999},
+  year    = {2018},
+  url     = {https://arxiv.org/abs/1804.03999},
+  note    = {Presented at MIDL 2018}
+}
+
+@article{kervadec2021boundary,
+  author  = {Kervadec, Hoel and Bouchtiba, Jihene and Desrosiers, Christian and Granger, Eric and Dolz, Jose and Ben Ayed, Ismail},
+  title   = {Boundary loss for highly unbalanced segmentation},
+  journal = {Medical Image Analysis},
+  volume  = {67},
+  pages   = {101851},
+  year    = {2021},
+  doi     = {10.1016/j.media.2020.101851},
+  url     = {https://arxiv.org/abs/1812.07032v3},
+  note    = {Conference version: MIDL 2019, PMLR 102:285--296; code: https://github.com/LIVIAETS/surface-loss}
+}
+
+@inproceedings{abraham2019focal,
+  author    = {Abraham, Nabila and Khan, Naimul Mefraz},
+  title     = {A Novel Focal Tversky loss function with improved Attention U-Net for lesion segmentation},
+  booktitle = {IEEE International Symposium on Biomedical Imaging (ISBI 2019)},
+  year      = {2019},
+  url       = {https://arxiv.org/abs/1810.07842}
+}
+
+@article{karimi2020hausdorff,
+  author  = {Karimi, Davood and Salcudean, Septimiu E.},
+  title   = {Reducing the Hausdorff Distance in Medical Image Segmentation with Convolutional Neural Networks},
+  journal = {IEEE Transactions on Medical Imaging},
+  volume  = {39},
+  number  = {2},
+  pages   = {499--513},
+  year    = {2020},
+  url     = {https://arxiv.org/abs/1904.10030}
+}
+
+@article{byra2020breast,
+  author  = {Byra, Michal and Jarosik, Piotr and Szubert, Aleksandra and Galperin, Michael and Ojeda-Fournier, Haydee and Olson, Linda and O'Boyle, Mary and Comstock, Christopher and Andre, Michael},
+  title   = {Breast mass segmentation in ultrasound with selective kernel U-Net},
+  journal = {Biomedical Signal Processing and Control},
+  volume  = {61},
+  pages   = {102027},
+  year    = {2020},
+  doi     = {10.1016/j.bspc.2020.102027},
+  url     = {https://pubmed.ncbi.nlm.nih.gov/34703489/}
+}
+
+@article{chen2021transunet,
+  author  = {Chen, Jieneng and Lu, Yongyi and Yu, Qihang and Luo, Xiangde and Adeli, Ehsan and Wang, Yan and Lu, Le and Yuille, Alan L. and Zhou, Yuyin},
+  title   = {TransUNet: Transformers Make Strong Encoders for Medical Image Segmentation},
+  journal = {arXiv preprint arXiv:2102.04306},
+  year    = {2021},
+  url     = {https://arxiv.org/abs/2102.04306v1},
+  note    = {MICCAI 2021}
+}
+
+@article{isensee2021nnunet,
+  author  = {Isensee, Fabian and Jaeger, Paul F. and Kohl, Simon A. A. and Petersen, Jens and Maier-Hein, Klaus H.},
+  title   = {nnU-Net: a self-configuring method for deep learning-based biomedical image segmentation},
+  journal = {Nature Methods},
+  volume  = {18},
+  pages   = {203--211},
+  year    = {2021},
+  doi     = {10.1038/s41592-020-01008-z},
+  url     = {https://pubmed.ncbi.nlm.nih.gov/33288961/}
+}
+
+@article{ma2024medsam,
+  author  = {Ma, Jun and He, Yuting and Li, Feifei and Han, Lin and You, Chenyu and Wang, Bo},
+  title   = {Segment anything in medical images},
+  journal = {Nature Communications},
+  volume  = {15},
+  pages   = {654},
+  year    = {2024},
+  doi     = {10.1038/s41467-024-44824-z},
+  url     = {https://pmc.ncbi.nlm.nih.gov/articles/PMC10803759/}
+}
+
+@article{sulaiman2024attention,
+  author  = {Sulaiman, Adel and Anand, Vatsala and Gupta, Sheifali and Rajab, Adel and Alshahrani, Hani and Al Reshan, Mana Saleh and Shaikh, Asadullah and Hamdi, Mohammed},
+  title   = {Attention based UNet model for breast cancer segmentation using BUSI dataset},
+  journal = {Scientific Reports},
+  volume  = {14},
+  pages   = {22422},
+  year    = {2024},
+  doi     = {10.1038/s41598-024-72712-5},
+  url     = {https://pubmed.ncbi.nlm.nih.gov/39341859/},
+  note    = {Reports Dice 0.92; flagged as an outlier in the literature review — cite with the leakage/protocol caveat, do not use as a target}
+}
+
+@article{anari2025explainable,
+  author  = {Anari, Shokofeh and Sadeghi, Soroush and Sheikhi, Ghazaal and Ranjbarzadeh, Ramin and Bendechache, Malika},
+  title   = {Explainable attention based breast tumor segmentation using a combination of UNet, ResNet, DenseNet, and EfficientNet models},
+  journal = {Scientific Reports},
+  volume  = {15},
+  year    = {2025},
+  doi     = {10.1038/s41598-024-84504-y},
+  url     = {https://pubmed.ncbi.nlm.nih.gov/39762417/}
+}
+
+@article{li2025cfformer,
+  author  = {Li, Jiaxuan and Xu, Qing and He, Xiangjian and Liu, Ziyu and Zhang, Daokun and Wang, Ruili and Qu, Rong and Qiu, Guoping},
+  title   = {CFFormer: Cross CNN-Transformer Channel Attention and Spatial Feature Fusion for Improved Segmentation of Low Quality Medical Images},
+  journal = {Medical Image Analysis},
+  year    = {2025},
+  url     = {https://arxiv.org/abs/2501.03629v1},
+  note    = {arXiv:2501.03629}
+}
+
+@article{pawlowska2023letter,
+  author  = {Paw{\l}owska, Anna and Karwat, Piotr and {\.{Z}}o{\l}ek, Norbert},
+  title   = {Letter to the Editor. Re: ``Dataset of breast ultrasound images''},
+  journal = {Data in Brief},
+  volume  = {48},
+  pages   = {109247},
+  year    = {2023},
+  doi     = {10.1016/j.dib.2023.109247},
+  url     = {https://doi.org/10.1016/j.dib.2023.109247}
+}
+
+@article{musah2025trustworthy,
+  author  = {Musah, Toufiq and Kalaiwo, Chinasa and Akram, Maimoona and Abdulai, Ubaida Napari and Adewole, Maruf and Dako, Farouk and Emegoakor, Adaobi Chiazor and Anazodo, Udunna C. and Adjei, Prince Ebenezer and Raymond, Confidence},
+  title   = {Towards Trustworthy Breast Tumor Segmentation in Ultrasound using Monte Carlo Dropout and Deep Ensembles for Epistemic Uncertainty Estimation},
+  journal = {arXiv preprint arXiv:2508.17768},
+  year    = {2025},
+  url     = {https://arxiv.org/abs/2508.17768v1}
+}
+
+@article{mallina2025xbusnet,
+  author  = {Mallina, Raja and Shareef, Bryar},
+  title   = {XBusNet: Text-Guided Breast Ultrasound Segmentation via Multimodal Vision--Language Learning},
+  journal = {Diagnostics},
+  volume  = {15},
+  pages   = {2849},
+  year    = {2025},
+  doi     = {10.3390/diagnostics15222849},
+  url     = {https://arxiv.org/abs/2509.07213v1}
+}
+
+@article{ma2026eamsha,
+  author  = {Ma, Lei and Lin, Xiaolin and Liang, Weiping and Liu, Wangwang},
+  title   = {EAMSHA-UNet: A breast cancer ultrasound image segmentation model based on edge-aware multi-scale hybrid attention},
+  journal = {Biomedical Signal Processing and Control},
+  volume  = {120},
+  pages   = {110160},
+  year    = {2026},
+  doi     = {10.1016/j.bspc.2026.110160},
+  url     = {https://www.sciencedirect.com/science/article/abs/pii/S1746809426007147}
+}
+
+@misc{alam2026ugb,
+  author = {Alam, Taukir and Hsu, Fang-Rong},
+  title  = {UGB-SegNet: Uncertainty-Guided Multi-Scale Attention and Boundary-Aware Learning for Breast Ultrasound Lesion Segmentation},
+  year   = {2026},
+  doi    = {10.64898/2026.10.03.26364633},
+  url    = {https://www.medrxiv.org/content/medrxiv/early/2026/10/05/2026.10.03.26364633.full.pdf},
+  note   = {medRxiv preprint, posted 5 Oct 2026, not peer-reviewed}
+}
+
+@article{singh2025diffusion,
+  author  = {Singh, Prateek and Dholey, Moumita and Vinod, P. K.},
+  title   = {A Dual-Mode ViT-Conditioned Diffusion Framework with an Adaptive Conditioning Bridge for Breast Cancer Segmentation},
+  journal = {arXiv preprint arXiv:2511.05989},
+  year    = {2025},
+  url     = {https://arxiv.org/abs/2511.05989v1},
+  note    = {Submitted to ISBI 2026, not peer-reviewed; claims BUSI Dice 0.96 — flagged as an outlier in the literature review}
+}
+
+@article{xu2023dcsaunet,
+  author  = {Xu, Qing and Ma, Zhicheng and He, Na and Duan, Wenting},
+  title   = {DCSAU-Net: A deeper and more compact split-attention U-Net for medical image segmentation},
+  journal = {Computers in Biology and Medicine},
+  volume  = {154},
+  pages   = {106626},
+  year    = {2023},
+  doi     = {10.1016/j.compbiomed.2023.106626},
+  url     = {https://doi.org/10.1016/j.compbiomed.2023.106626}
+}
+
+@inproceedings{milletari2016vnet,
+  author    = {Milletari, Fausto and Navab, Nassir and Ahmadi, Seyed-Ahmad},
+  title     = {V-Net: Fully Convolutional Neural Networks for Volumetric Medical Image Segmentation},
+  booktitle = {2016 Fourth International Conference on 3D Vision (3DV)},
+  year      = {2016},
+  doi       = {10.1109/3DV.2016.79},
+  url       = {https://doi.org/10.1109/3DV.2016.79}
+}
+
+@inproceedings{sudre2017generalised,
+  author    = {Sudre, Carole H. and Li, Wenqi and Vercauteren, Tom and Ourselin, Sebastien and Cardoso, M. Jorge},
+  title     = {Generalised Dice Overlap as a Deep Learning Loss Function for Highly Unbalanced Segmentations},
+  booktitle = {Deep Learning in Medical Image Analysis and Multimodal Learning for Clinical Decision Support (DLMIA / ML-CDS 2017), LNCS 10553},
+  year      = {2017},
+  doi       = {10.1007/978-3-319-67558-9_28},
+  url       = {https://doi.org/10.1007/978-3-319-67558-9_28}
+}

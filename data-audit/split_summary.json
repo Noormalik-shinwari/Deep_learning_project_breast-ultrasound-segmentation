@@ -1,0 +1,66 @@
+{
+  "seed": 42,
+  "targets": {
+    "train": 453,
+    "val": 97,
+    "test": 97
+  },
+  "final_counts": {
+    "train": 453,
+    "val": 96,
+    "test": 98
+  },
+  "tertile_cuts": {
+    "small_max": 0.03169418377324222,
+    "medium_max": 0.10385013612420053
+  },
+  "n_groups": 606,
+  "multi_image_groups": 142,
+  "multi_class_groups": [
+    [
+      "benign (131)",
+      "benign (42)",
+      "malignant (51)"
+    ],
+    [
+      "benign (164)",
+      "benign (85)",
+      "malignant (52)"
+    ],
+    [
+      "benign (333)",
+      "malignant (77)"
+    ],
+    [
+      "benign (399)",
+      "malignant (93)"
+    ],
+    [
+      "benign (406)",
+      "malignant (94)"
+    ],
+    [
+      "benign (433)",
+      "malignant (145)"
+    ]
+  ],
+  "by_split_class": {
+    "test/benign": 66,
+    "test/malignant": 32,
+    "train/benign": 305,
+    "train/malignant": 148,
+    "val/benign": 66,
+    "val/malignant": 30
+  },
+  "by_split_tertile": {
+    "test/large": 34,
+    "test/medium": 31,
+    "test/small": 33,
+    "train/large": 151,
+    "train/medium": 151,
+    "train/small": 151,
+    "val/large": 31,
+    "val/medium": 33,
+    "val/small": 32
+  }
+}

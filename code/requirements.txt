@@ -1,0 +1,17 @@
+# Requirements — versions actually installed in the working training environment (Python 3.12, CPU)
+# Install with:  pip install -r requirements.txt
+# torch CPU wheel: if pip cannot find torch==2.15.0+cpu from PyPI, use:
+#   pip install torch==2.15.0+cpu --index-url https://download.pytorch.org/whl/cpu
+# torchvision is NOT required (no file in code/ imports it).
+# pyarrow and imagehash are needed only by audit_dataset.py (Step 1).
+# scikit-image is installed in the training environment but not imported by the current code;
+# it is kept here because it is commonly used for image metrics and may be needed by evaluate.py.
+torch==2.15.0+cpu
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+scikit-image==0.26.0
+Pillow==13.0.0
+matplotlib==3.11.2
+ImageHash==4.3.2
+pyarrow==26.0.1
